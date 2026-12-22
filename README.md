@@ -1,2 +1,3 @@
-# honiaasiaziz
-my personal profile and introfuction as a software engineering student 
+HONIA ASI AZIZ
+writing in JAVA ( BEGINNER )
+honia.asi.aziz@gmail.com
